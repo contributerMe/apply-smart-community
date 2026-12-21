@@ -1,0 +1,14 @@
+interface:
+  display_name: ApplySmart Community
+  short_description: Draft personalized Gmail applications from a job post
+  default_prompt: Use $apply-smart-community to draft an application from my résumé
+    and this job post.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
